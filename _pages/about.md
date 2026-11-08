@@ -20,7 +20,8 @@ redirect_from:
 # About Me
 
 
-I am currently a researcher holding a Ph.D. in Mechanical Engineering from Beijing Institute of Technology (BIT).
+I am currently a postdoctoral researcher holding at the [Information Modelling lab](https://www.mn.uio.no/ifi/english/research/networks/im-lab/) at the University of Oslo.
+I received my Ph.D. degree in Mechanical Engineering from Beijing Institute of Technology (BIT).
 From 2024 to 2025, I was a guest researcher at the [SIRIUS Research Centre](https://sirius-labs.no/) at the University of Oslo. 
 I am also certified the INCOSE Associate Systems Engineering Professional (ASEP).
 
@@ -28,7 +29,7 @@ I am also certified the INCOSE Associate Systems Engineering Professional (ASEP)
 
 My current research focuses on Cognitive Digital Thread (CDT) in Model-based Systems Engineering (MBSE), in particular with:
 - Concept/Framework/Formalization/Tool-chain-design of CDT 
-- MBSE methods for engineering systems design
+- MBSE approaches for industrial systems design based on [IMF](https://www.mn.uio.no/ifi/english/research/networks/im-lab/imf/) and [KARMA](https://std.samr.gov.cn/gb/search/gbDetailed?id=36DE96AA3EADCD71E06397BE0A0A23D9)
 
 [//]: # (My google scholar links: <a href='https://scholar.google.com/citations?user=linMyIYAAAAJ'><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FWuShouXuan%2FWuShouXuan.github.io@google-scholar-stats%2Fgs_data_shieldsio.json&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.)
 
@@ -39,6 +40,43 @@ My current research focuses on Cognitive Digital Thread (CDT) in Model-based Sys
 # Experience & Education
 
 <div class="about-timeline" aria-label="Experience and education timeline">
+
+  <article class="about-timeline__item">
+    <div class="about-timeline__card">
+
+      <div class="about-timeline__logo">
+        <img
+          src="{{ '/images/oslo.png' | relative_url }}"
+          alt="University of Oslo logo"
+          loading="lazy"
+        >
+      </div>
+
+      <div class="about-timeline__content">
+        <div class="about-timeline__topline">
+        <h3 class="about-timeline__institution">
+
+            University of Oslo
+
+        </h3>
+          <time class="about-timeline__period">
+            Nov 2026 – Now
+          </time>
+        </div>
+
+
+
+        <p class="about-timeline__role">
+          Postdoctoral Researcher
+        </p>
+
+        <p class="about-timeline__detail">
+          Information Modelling Lab, Department of Informatics · Oslo, Norway
+        </p>
+      </div>
+
+    </div>
+  </article>
 
   <article class="about-timeline__item">
     <div class="about-timeline__card">
@@ -70,7 +108,7 @@ My current research focuses on Cognitive Digital Thread (CDT) in Model-based Sys
         </p>
 
         <p class="about-timeline__detail">
-          SIRIUS Research Centre · Oslo, Norway
+          SIRIUS Research Centre, Department of Informatics · Oslo, Norway
         </p>
       </div>
 
