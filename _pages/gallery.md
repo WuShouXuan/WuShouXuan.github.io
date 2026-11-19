@@ -26,6 +26,7 @@ author_profile: true
 - _[Journal of Industrial Information Integration](https://www.sciencedirect.com/journal/journal-of-industrial-information-integration)_
 - _[Advanced Engineering Informatics](https://www.sciencedirect.com/journal/advanced-engineering-informatics)_
 - _[Digital Engineering](https://www.sciencedirect.com/journal/digital-engineering)_
+- _[Engineering Applications of Artificial Intelligence](https://www.sciencedirect.com/journal/engineering-applications-of-artificial-intelligence)_
 - _[Aerospace Science and Technology](https://www.sciencedirect.com/journal/aerospace-science-and-technology)_
 - _[Array](https://www.sciencedirect.com/journal/array)_
 - _[Computer Standards & Interfaces](https://www.sciencedirect.com/journal/computer-standards-and-interfaces)_
