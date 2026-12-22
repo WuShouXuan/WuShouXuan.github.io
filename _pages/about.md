@@ -20,7 +20,7 @@ redirect_from:
 # About Me
 
 
-I am currently a postdoctoral researcher holding at the [Information Modelling lab](https://www.mn.uio.no/ifi/english/research/networks/im-lab/) at the University of Oslo.
+I am currently a postdoctoral researcher in the [Information Modelling lab](https://www.mn.uio.no/ifi/english/research/networks/im-lab/) at the University of Oslo.
 I received my Ph.D. degree in Mechanical Engineering from Beijing Institute of Technology (BIT).
 From 2024 to 2025, I was a guest researcher at the [SIRIUS Research Centre](https://sirius-labs.no/) at the University of Oslo. 
 I am also certified the INCOSE Associate Systems Engineering Professional (ASEP).
