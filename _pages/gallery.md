@@ -46,3 +46,4 @@ author_profile: true
 ## Conference technical program committee/reviewer
 - [IEEE SysCon 2026](https://2026.ieeesyscon.org/)
 - [IEEE SysCon 2027](https://ieeesyscon.org/2027)
+- [INCOSE IS 2027](https://www.incose.org/events-education/international-symposium/)
