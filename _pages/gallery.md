@@ -36,6 +36,7 @@ author_profile: true
 - _[Future transportation](https://www.mdpi.com/journal/futuretransp)_  
 - _[Systems](https://www.mdpi.com/journal/systems)_
 - _[Applied Sciences](https://www.mdpi.com/journal/applsci)_
+- _[Aerospace](https://www.mdpi.com/journal/aerospace)_
 
 ## Scientific Societies Role
 - [INCOSE Associate Systems Engineering Professional (ASEP) (No.11257)](https://www.credential.net/9aecf748-f872-4375-9e6b-8861348af485#acc.7XGzUOoW)
